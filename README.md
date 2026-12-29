@@ -29,3 +29,7 @@ Upload all files to the root of `dearjawed/outstares-schon-website` and commit t
 ## Latest refinements (Version 8)
 - Header OUTSTARES wordmark now uses the same Italiana display typeface as the footer and is antique gold; the existing SCHÖN styling is retained in the same gold.
 - JAWED is listed as Director and links to https://jawed.outstares.com/.
+
+
+## Header wordmark refinement — Version 9
+The OUTSTARES line is smaller and set in warm ivory, with letter spacing adjusted so its visual width aligns more closely with SCHÖN. SCHÖN retains its antique-gold colour and original size. The wordmark hierarchy and overall style are preserved.
