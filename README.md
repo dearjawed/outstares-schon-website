@@ -93,3 +93,9 @@ The layout, content, leadership styling, and responsive behaviour are retained.
 - Sound visual keeps its existing purple glow; only the grey-green outer background is darkened to near-black.
 - Meet us / Find Schön section changes from forest green to a restrained deep royal-purple background.
 - No other layout, typography, content, imagery, or section changes.
+
+
+## Version 21: Fair hair pricing
+- Added a dedicated customer-first pricing promise after the treatment categories.
+- Clearly states that hair service charges are based on hair length, not hair thickness, and that no extra surcharge is added for thicker or more voluminous hair.
+- No logo or emblem image files are included in this update ZIP. Keep the existing logo assets in the GitHub repository; they do not need to be replaced.
