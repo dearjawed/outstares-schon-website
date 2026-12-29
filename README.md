@@ -107,3 +107,12 @@ The layout, content, leadership styling, and responsive behaviour are retained.
 - Meet Schön section now uses a layered deep aubergine / near-black background with restrained violet atmosphere and subtle warm detailing.
 - Colour & Texture treatment artwork now uses a dark champagne-bronze / gold palette instead of purple, remaining distinct from the warmer Skin & Facial artwork.
 - No logo assets are included in this update ZIP. Keep existing logo files in the repository.
+
+
+## Version 23: Schön point of view and six promises
+- Replaced the vague “Not more. More meaningful.” headline with “Beauty begins with understanding.”
+- Strengthened the introduction around being heard, individual needs, quality and honest value.
+- Expanded the promises from three to six: Understanding, Honest Guidance, Transparent Pricing, Professional Craft, Purity & Hygiene, and Respect for People.
+- Added a closing standard: “Trust is earned in every interaction.”
+- Retains the Version 22 design, colour refinements, transparent hair-thickness pricing section and existing site content.
+- No logo or emblem image files are included. Keep existing logo assets in the repository.

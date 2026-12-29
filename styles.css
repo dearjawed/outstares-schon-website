@@ -377,3 +377,50 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
     radial-gradient(ellipse at 78% 38%,rgba(204,166,99,.25),transparent 38%),
     linear-gradient(125deg,#17130e 0%,#302316 42%,#49351f 68%,#17130f 100%);
 }
+
+
+/* V23: six distinct, tangible Schön promises. */
+.manifesto-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  column-gap:5%;
+  row-gap:62px;
+}
+.manifesto-item p{
+  max-width:340px;
+  line-height:1.9;
+}
+.manifesto-signoff{
+  margin-top:78px;
+  padding-top:22px;
+  border-top:1px solid rgba(255,255,255,.16);
+  display:grid;
+  grid-template-columns:1fr 1.4fr 1.4fr;
+  align-items:center;
+  gap:24px;
+}
+.manifesto-signoff span{
+  color:#cbb16e;
+  font-size:8px;
+  letter-spacing:.2em;
+}
+.manifesto-signoff p{
+  margin:0;
+  color:#e8e3d8;
+  font-family:Italiana,serif;
+  font-size:clamp(22px,2.4vw,32px);
+}
+.manifesto-signoff small{
+  color:#aaa99e;
+  font-size:10px;
+  line-height:1.8;
+}
+@media(max-width:950px){
+  .manifesto-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:48px}
+  .manifesto-signoff{grid-template-columns:1fr 1.4fr}
+  .manifesto-signoff small{grid-column:2}
+}
+@media(max-width:700px){
+  .manifesto-grid{grid-template-columns:1fr;gap:34px}
+  .manifesto-signoff{grid-template-columns:1fr;gap:12px;margin-top:48px}
+  .manifesto-signoff small{grid-column:auto}
+}
