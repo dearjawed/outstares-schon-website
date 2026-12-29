@@ -287,80 +287,19 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
 }
 
 
-/* V19: broad architectural ambient light. Keep the panels truly black;
-   let the jewel-toned illumination travel across the full surface. */
-.sensory-light .sensory-visual{
-  background:
-    radial-gradient(ellipse 78% 118% at 50% 50%,
-      rgba(207,180,119,.30) 0%,
-      rgba(171,151,99,.24) 16%,
-      rgba(66,133,82,.44) 39%,
-      rgba(25,82,49,.42) 62%,
-      rgba(8,28,17,.20) 82%,
-      rgba(3,5,4,0) 100%),
-    radial-gradient(ellipse 100% 150% at 50% 50%,
-      rgba(12,48,28,.52) 0%,
-      rgba(4,8,5,0) 74%),
-    #030504;
-}
-.sensory-light .light-disc{
-  width:176px;
-  height:176px;
-  border:1px solid rgba(235,216,164,.92);
-  box-shadow:
-    0 0 0 1px rgba(235,216,164,.05),
-    0 0 34px rgba(225,202,143,.22),
-    0 0 95px rgba(89,153,101,.22);
-}
-
-/* A wide, saturated amethyst wash with a restrained champagne-gold centre. */
+/* V20: two restrained colour refinements on the exact Version 16 baseline. */
+/* Keep the sound's existing purple glow; replace only the grey-green outer field with black. */
 .sensory-audio .sensory-visual{
   background:
-    radial-gradient(ellipse 80% 120% at 50% 50%,
-      rgba(203,171,111,.22) 0%,
-      rgba(151,91,181,.42) 17%,
-      rgba(117,51,158,.62) 39%,
-      rgba(72,29,103,.48) 64%,
-      rgba(25,12,34,.18) 84%,
-      rgba(3,3,5,0) 100%),
-    radial-gradient(ellipse 110% 150% at 50% 50%,
-      rgba(31,12,43,.52) 0%,
-      rgba(3,3,5,0) 76%),
-    #030305;
-}
-.sensory-audio .sound-orbit{
-  width:176px;
-  height:176px;
-  border:1px solid rgba(235,216,164,.92);
-  box-shadow:
-    0 0 0 1px rgba(235,216,164,.05),
-    0 0 30px rgba(226,202,145,.18),
-    0 0 74px rgba(151,91,181,.24);
-}
-.sensory-audio .sound-orbit b{
-  color:#f0d99b;
-  text-shadow:0 0 18px rgba(240,217,155,.42);
-}
-.sensory-audio .sound-orbit i{
-  background:linear-gradient(rgba(235,216,164,.9),transparent);
+    radial-gradient(ellipse at 50% 50%,
+      #9a6b9c 0%,
+      #51375c 25%,
+      #211526 55%,
+      #080709 82%,
+      #050506 100%);
 }
 
-/* Retain the approved black-and-gold UNWIND panel. */
-.sensory-calm .sensory-visual{
-  background:
-    radial-gradient(ellipse 72% 112% at 50% 50%,
-      rgba(211,183,119,.28) 0%,
-      rgba(137,108,57,.25) 22%,
-      rgba(63,51,29,.30) 48%,
-      rgba(3,5,4,0) 100%),
-    #030504;
+/* Give the Find Schön / Meet us area a subtle royal-purple ground instead of forest green. */
+.visit{
+  background:linear-gradient(120deg,#24182b 0%,#130f17 70%,#0b090d 100%);
 }
-.sensory-calm .calm-halo{
-  border-color:rgba(235,216,164,.94);
-  box-shadow:
-    0 0 0 1px rgba(235,216,164,.05),
-    0 0 34px rgba(225,202,143,.18),
-    0 0 84px rgba(173,139,76,.16),
-    inset 0 0 25px rgba(216,189,124,.10);
-}
-.sensory-calm .calm-halo span{color:#f0d99b}

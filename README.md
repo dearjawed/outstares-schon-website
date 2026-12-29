@@ -88,18 +88,8 @@ The layout, content, leadership styling, and responsive behaviour are retained.
 - The founder principle is presented as JAWED's personal commitment behind the Outstares vision, not as an unrelated sensory-section footer.
 
 
-## Version 18: Black + Jewel Light
-Starting from the approved Version 16:
-- Intelligent lighting: near-black background, richer emerald-green glow, antique-gold ring.
-- Premium audio: near-black background, stronger royal-purple glow, antique-gold ring and sound mark.
-- Sensory comfort: retains the approved black-and-gold UNWIND treatment.
-- Layout, typography, content, founder commitment, leadership and navigation are unchanged.
-
-
-## Version 19: Broad Ambient Jewel Lighting
-- Reworked the lighting gradients to spread broadly across each black visual panel.
-- Emerald illumination now has a wide, soft architectural wash with a restrained gold centre.
-- Royal-purple audio illumination now spreads across the panel instead of forming a tight bright ring.
-- Fine champagne-gold outlines remain as focal details.
-- The black-and-gold UNWIND treatment is retained.
-- All page layout, typography, wording and sections remain unchanged.
+## Version 20: Version 16 baseline with two colour adjustments
+- Restores the complete approved Version 16 website files and design.
+- Sound visual keeps its existing purple glow; only the grey-green outer background is darkened to near-black.
+- Meet us / Find Schön section changes from forest green to a restrained deep royal-purple background.
+- No other layout, typography, content, imagery, or section changes.
