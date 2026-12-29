@@ -24,3 +24,8 @@ A premium, responsive website for Outstares Schön, a luxury unisex hair and bea
 - Root directory: `/` (default)
 
 Upload all files to the root of `dearjawed/outstares-schon-website` and commit to `main`.
+
+
+## Latest refinements (Version 8)
+- Header OUTSTARES wordmark now uses the same Italiana display typeface as the footer and is antique gold; the existing SCHÖN styling is retained in the same gold.
+- JAWED is listed as Director and links to https://jawed.outstares.com/.
