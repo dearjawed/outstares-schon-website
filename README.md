@@ -33,3 +33,10 @@ Upload all files to the root of `dearjawed/outstares-schon-website` and commit t
 
 ## Header wordmark refinement — Version 9
 The OUTSTARES line is smaller and set in warm ivory, with letter spacing adjusted so its visual width aligns more closely with SCHÖN. SCHÖN retains its antique-gold colour and original size. The wordmark hierarchy and overall style are preserved.
+
+
+## Sensory experience section — Version 10
+- Replaced the former short ambiance panel with a full “An atmosphere that understands you” section.
+- Added three distinct editorial cards: intelligent lighting, premium audio & acoustics, and sensory comfort.
+- Audio copy focuses on the guest experience, balanced sound distribution, comfortable listening levels and natural conversation; it avoids unverified equipment or acoustic-performance claims.
+- Includes responsive layouts for mobile and desktop.
