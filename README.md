@@ -1,37 +1,32 @@
-# Outstares Schön website
+# Outstares Schön — Website
 
-The first public website for Outstares Schön — a responsive static HTML, CSS and JavaScript landing page.
+A responsive, premium static website for Outstares Schön, a luxury unisex hair and beauty salon coming to Bansdroni, Kolkata.
 
-## Included files
+## Files
+- `index.html` — complete page, metadata and BeautySalon structured data
+- `styles.css` — responsive black/obsidian, antique-gold, emerald and plum design
+- `script.js` — mobile navigation and footer year
+- `outstares-schon-hero-banner.png` — hero artwork, displayed with `object-fit: contain` so the full image is visible without cropping or zooming
+- `robots.txt` and `sitemap.xml` — search crawler files
 
-- `index.html` — website content, SEO metadata and BeautySalon structured data
-- `styles.css` — responsive black, gold, emerald and purple visual design
-- `script.js` — mobile navigation and dynamic copyright year
-- `outstares-schon-hero-banner.png` — hero banner image used by the homepage
-- `robots.txt` — crawler instructions
-- `sitemap.xml` — sitemap for search engines
-
-## Deploy with Cloudflare Pages
-
-Connect the GitHub repository `dearjawed/outstares-schon-website`.
-
-Use these settings:
-
-- Framework preset: `None`
+## Cloudflare Pages settings
+- Framework preset: None
 - Production branch: `main`
 - Build command: leave blank
-- Build output directory: `.` (the repository root)
+- Build output directory: `.`
 - Root directory: `/` (default)
 
-Then choose **Save and Deploy**.
+## Upload
+Extract the ZIP and upload all files to the root of the existing GitHub repository `dearjawed/outstares-schon-website`. Replace the previous files with these versions, then let Cloudflare Pages deploy the new commit.
 
-## Upload to GitHub
+## Brand details used
+- Outstares Schön — Luxury Unisex Hair & Beauty Salon
+- Bansdroni, Kolkata, West Bengal, India
+- Founder & Managing Director: JAWED
+- Director: Mili Sarkar
+- Opening: 2027 (no exact date published)
 
-Extract this ZIP and upload all included files to the root of the existing repository. Replace the existing `README.md` with this version. The ZIP includes the hero banner, so you can upload all files together.
+## Content boundaries
+The service list includes hair, scalp, skin, grooming, manicure and pedicure services. It does not list makeup services or nail art. The site communicates no forced selling, no aggressive upselling and no staff sales targets.
 
-## Before launch
-
-The page currently says opening early 2027 and uses the Bansdroni location:
-Opposite Masterda Surya Sen Metro Station, Gate No. 1, Bansdroni, Kolkata, West Bengal, India.
-
-No phone number, email address, exact opening day, or appointment link is published because these details have not yet been confirmed.
+The purified-water statement is written as a brand-provided standard: purified water is used at wash and treatment stations, and customers are invited to test or verify it firsthand.

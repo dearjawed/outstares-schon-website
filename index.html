@@ -3,25 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090909">
-  <title>Outstares Schön | A Considered Hair & Beauty Experience in Kolkata</title>
-  <meta name="description" content="Discover Outstares Schön, a premium hair and beauty salon coming soon to Bansdroni, Kolkata. Thoughtful care, considered recommendations and professional craftsmanship." />
+  <meta name="theme-color" content="#090a09">
+  <title>Outstares Schön | Luxury Hair & Beauty Salon in Bansdroni, Kolkata</title>
+  <meta name="description" content="Outstares Schön is a luxury unisex hair and beauty salon coming to Bansdroni, Kolkata. Thoughtful care, technical precision, purified water and pressure-free hospitality.">
   <link rel="canonical" href="https://schon.outstares.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Outstares Schön | A Considered Hair & Beauty Experience">
-  <meta property="og:description" content="A new standard of thoughtful hair and beauty care is coming to Bansdroni, Kolkata.">
+  <meta property="og:title" content="Outstares Schön | Beauty, with intention.">
+  <meta property="og:description" content="A more considered approach to hair, skin and self-care is coming to Bansdroni, Kolkata.">
   <meta property="og:url" content="https://schon.outstares.com/">
   <meta property="og:image" content="https://schon.outstares.com/outstares-schon-hero-banner.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BeautySalon",
     "name": "Outstares Schön",
-    "description": "A premium hair and beauty salon focused on thoughtful care, professional craftsmanship and considered recommendations.",
+    "description": "Luxury unisex hair and beauty salon offering thoughtful care, technical precision and pressure-free hospitality.",
     "url": "https://schon.outstares.com/",
     "image": "https://schon.outstares.com/outstares-schon-hero-banner.png",
     "address": {
@@ -35,68 +35,108 @@
   </script>
 </head>
 <body>
-  <div class="announcement"><span class="spark">✦</span> A NEW BEAUTY DESTINATION IS TAKING SHAPE IN KOLKATA <span class="spark">✦</span></div>
+  <div class="announcement"><span>✦</span> A NEW BEAUTY DESTINATION IS TAKING SHAPE IN KOLKATA <span>✦</span></div>
   <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="Outstares Schön home">OUTSTARES <span>SCHÖN</span></a>
-    <nav aria-label="Main navigation">
+    <a class="wordmark" href="#top" aria-label="Outstares Schön home">OUTSTARES <i>SCHÖN</i><small>HAIR · SKIN · SELF-CARE</small></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
       <a href="#philosophy">Our philosophy</a>
       <a href="#experience">The experience</a>
-      <a href="#visit">Find us</a>
+      <a href="#services">Services</a>
+      <a href="#find-us">Find us</a>
     </nav>
-    <a class="header-link" href="#visit">COMING SOON <span>↗</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <a class="header-cta" href="#find-us">COMING SOON <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
   </header>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#philosophy">Our philosophy</a><a href="#experience">The experience</a><a href="#services">Services</a><a href="#find-us">Find us</a>
+  </nav>
+
   <main id="top">
     <section class="hero">
-      <div class="hero-image" role="img" aria-label="Outstares Schön campaign banner"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content">
+      <div class="hero-copy">
         <p class="eyebrow">THE ART OF FEELING YOUR BEST</p>
         <h1>Beauty, with<br><em>intention.</em></h1>
-        <p class="hero-copy">A more considered approach to hair, skin and self-care is coming to Bansdroni.</p>
-        <a class="gold-link" href="#philosophy">DISCOVER SCHÖN <span>↘</span></a>
+        <p class="hero-lede">A more considered approach to hair, skin and self-care is coming to Bansdroni.</p>
+        <a class="text-link" href="#philosophy">DISCOVER SCHÖN <span>↘</span></a>
+        <div class="hero-meta"><span>KOLKATA</span><b>·</b><span>EST. 2027</span></div>
       </div>
-      <div class="hero-index">KOLKATA · EST. 2027</div>
+      <div class="hero-art" aria-label="Outstares Schön signature crown emblem">
+        <img src="./outstares-schon-hero-banner.png" alt="Outstares Schön signature crown and monogram artwork">
+      </div>
+      <div class="hero-index">01 <span>/</span> THE SCHÖN PHILOSOPHY</div>
     </section>
-    <section class="intro section-pad" id="philosophy">
-      <div class="section-kicker">01 / THE SCHÖN PHILOSOPHY</div>
-      <div class="intro-grid">
-        <h2>Luxury is not<br>just how it <em>looks.</em></h2>
-        <div class="intro-copy">
-          <p class="lead">It is how thoughtfully you are cared for.</p>
-          <p>At Outstares Schön, we believe a great salon experience begins with listening. Understanding you, respecting your choices and bringing together skilled hands, considered techniques and a welcoming atmosphere.</p>
-          <p>Our approach is personal, never pressured. We believe in honest recommendations, not unnecessary treatments — and in helping you leave feeling as good as you look.</p>
+
+    <section class="philosophy section-wrap" id="philosophy">
+      <div class="section-label">01 / THE SCHÖN PHILOSOPHY</div>
+      <div class="philosophy-grid">
+        <div><p class="eyebrow">A DIFFERENT KIND OF SALON EXPERIENCE</p><h2>Luxury is not<br>just how it <em>looks.</em></h2></div>
+        <div class="philosophy-copy"><p class="lead">It is how thoughtfully you are cared for.</p><p>At Outstares Schön, we believe a great salon experience begins with listening. Understanding you, respecting your choices and bringing together skilled hands, considered techniques and a welcoming atmosphere.</p><p>Our approach is personal, never pressured. We believe in honest recommendations, not unnecessary treatments — and in helping you leave feeling as good as you look.</p></div>
+      </div>
+      <div class="principles">
+        <article><span>01</span><h3>Thoughtful care</h3><p>Your preferences come first. Every consultation begins with listening.</p></article>
+        <article><span>02</span><h3>Honest guidance</h3><p>Clear, considered recommendations. Never a push to buy more.</p></article>
+        <article><span>03</span><h3>Craft & detail</h3><p>Professional skill, attention to detail and respect for the process.</p></article>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience-image"><div class="image-note">A SPACE TO RESET<br><span>CALM BY DESIGN</span></div></div>
+      <div class="experience-copy">
+        <div class="section-label">02 / THE EXPERIENCE</div>
+        <p class="eyebrow">CONSIDERED IN EVERY DETAIL</p>
+        <h2>Made for a<br><em>better kind</em><br>of pause.</h2>
+        <p class="lead">An atmosphere that lets you slow down, settle in and feel looked after.</p>
+        <p>From adjustable smart lighting to balanced acoustics, every detail is considered to create a calm, unhurried environment — a genuine reset within your day.</p>
+      </div>
+    </section>
+
+    <section class="standards section-wrap">
+      <div class="section-label">03 / THE OUTSTARES STANDARDS</div>
+      <div class="standards-heading"><p class="eyebrow">MORE THAN A PROMISE</p><h2>Care you can<br><em>see, feel & verify.</em></h2></div>
+      <div class="standard-grid">
+        <article class="standard-card"><span class="number">01</span><div class="line-icon">◈</div><h3>Purified water.<br>Openly verifiable.</h3><p>Purified water is used across our wash and treatment stations. We welcome clients to test or verify water quality firsthand, because confidence should never be a mystery.</p></article>
+        <article class="standard-card"><span class="number">02</span><div class="line-icon">✧</div><h3>Smart ambiance.<br>Thoughtfully tuned.</h3><p>Customizable smart lighting, balanced acoustics and an unhurried atmosphere come together to make your appointment feel like a reset.</p></article>
+        <article class="standard-card"><span class="number">03</span><div class="line-icon">◇</div><h3>Zero pressure.<br>Complete transparency.</h3><p>No aggressive upselling, forced product pitches or staff sales targets. Recommendations are based on what your hair and skin actually need.</p></article>
+        <article class="standard-card"><span class="number">04</span><div class="line-icon">✦</div><h3>Professional<br>by every measure.</h3><p>Precision techniques, premium salon-grade products, strict hygiene protocols and refined embossed A5/A6 physical billing receipts.</p></article>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-label">04 / THE SCHÖN EDIT</div>
+      <div class="services-top"><div><p class="eyebrow">EXPERTISE, WITH INTENTION</p><h2>Discover your<br><em>own ritual.</em></h2></div><p class="services-intro">A considered collection of hair, skin and grooming services, shaped around your needs and delivered with care.</p></div>
+      <div class="service-list">
+        <article><span>01</span><div><h3>Hair Architecture & Styling</h3><p>Precision haircuts · Bespoke styling · Blowouts · Curls · Crimping · Deep waves</p></div><b>↗</b></article>
+        <article><span>02</span><div><h3>Hair Colour & Texture</h3><p>Global colour · Highlights · Balayage · Root touch-ups · Smoothing · Keratin · Repair treatments</p></div><b>↗</b></article>
+        <article><span>03</span><div><h3>Scalp & Hair Rituals</h3><p>Deep-conditioning hair spas · Scalp therapy · Restorative micro-mist and steam treatments</p></div><b>↗</b></article>
+        <article><span>04</span><div><h3>Skin & Facial Therapy</h3><p>Custom facials · Hydration treatments · Deep-cleansing rituals · Personalised skincare</p></div><b>↗</b></article>
+        <article><span>05</span><div><h3>Grooming & Essential Care</h3><p>Threading · Waxing · Refined unisex grooming · Manicure · Pedicure</p></div><b>↗</b></article>
+      </div>
+      <p class="service-note">Every service begins with a conversation. Your comfort and informed choice come first.</p>
+    </section>
+
+    <section class="leadership">
+      <div class="leadership-inner">
+        <div class="section-label">05 / THE PEOPLE BEHIND SCHÖN</div>
+        <p class="eyebrow">A SHARED POINT OF VIEW</p>
+        <h2>Led with purpose.<br><em>Built around care.</em></h2>
+        <div class="leaders">
+          <div><span>FOUNDER & MANAGING DIRECTOR</span><h3>JAWED</h3></div>
+          <div><span>DIRECTOR</span><h3>Mili Sarkar</h3></div>
         </div>
       </div>
-      <div class="gold-rule"></div>
-      <div class="values">
-        <div><span>01</span><h3>Thoughtful care</h3><p>Your preferences come first. Every consultation begins with listening.</p></div>
-        <div><span>02</span><h3>Honest guidance</h3><p>Clear, considered recommendations. Never a push to buy more.</p></div>
-        <div><span>03</span><h3>Craft & detail</h3><p>Professional skill, attention to detail and respect for the process.</p></div>
-      </div>
     </section>
-    <section class="experience section-pad" id="experience">
-      <div class="section-kicker">02 / THE EXPERIENCE</div>
-      <div class="experience-heading"><h2>Made for your<br><em>own kind of beautiful.</em></h2><p>A thoughtful range of salon and beauty experiences, shaped around individual needs.</p></div>
-      <div class="service-grid">
-        <article class="service-card hair"><div class="service-no">01</div><div><p>THE ART OF FORM</p><h3>Hair</h3><span>Styling · Cutting · Colour · Hair care</span></div></article>
-        <article class="service-card skin"><div class="service-no">02</div><div><p>THE RITUAL OF CARE</p><h3>Skin</h3><span>Facials · Skin rituals · Personal care</span></div></article>
-        <article class="service-card hands"><div class="service-no">03</div><div><p>THE FINISHING TOUCH</p><h3>Hands & Feet</h3><span>Manicure · Pedicure · Nail care</span></div></article>
-        <article class="service-card grooming"><div class="service-no">04</div><div><p>THE PERSONAL DETAIL</p><h3>Grooming</h3><span>Barbering · Grooming · Everyday refinement</span></div></article>
-      </div>
-      <p class="service-note">Our complete service menu and appointment options will be shared closer to opening.</p>
-    </section>
-    <section class="quote-band"><span class="quote-mark">“</span><p>Come as you are.<br><em>Leave feeling more yourself.</em></p><span class="quote-sign">THE SCHÖN PROMISE</span></section>
-    <section class="visit section-pad" id="visit">
-      <div class="section-kicker">03 / FIND YOUR WAY TO SCHÖN</div>
+
+    <section class="visit section-wrap" id="find-us">
+      <div class="section-label">06 / FIND SCHÖN</div>
       <div class="visit-grid">
-        <div><h2>A new address<br>for <em>self-care.</em></h2><p class="visit-copy">We are preparing to welcome you to a new salon experience in South Kolkata.</p></div>
-        <div class="address-card"><span class="pin">✦ &nbsp; BANS DRONI, KOLKATA</span><h3>Outstares Schön</h3><p>Opposite Masterda Surya Sen Metro Station<br>Gate No. 1, Bansdroni<br>Kolkata, West Bengal, India</p><a class="gold-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Masterda+Surya+Sen+Metro+Station+Gate+1+Bansdroni+Kolkata">VIEW AREA ON MAP <span>↗</span></a></div>
+        <div><p class="eyebrow">A NEW ADDRESS FOR SELF-CARE</p><h2>Your time.<br><em>Well spent.</em></h2><p class="lead">Outstares Schön is taking shape in Bansdroni, Kolkata.</p></div>
+        <div class="address-card"><span>VISIT US</span><h3>Outstares Schön</h3><p>Opposite Masterda Surya Sen Metro Station<br>Gate No. 1, Bansdroni<br>Kolkata, West Bengal, India</p><a href="https://www.google.com/maps/search/?api=1&query=Masterda+Surya+Sen+Metro+Station+Gate+1+Bansdroni+Kolkata" target="_blank" rel="noopener">VIEW LOCATION ↗</a><div class="opening">OPENING SOON <b>·</b> 2027</div></div>
       </div>
     </section>
-    <section class="coming"><p class="eyebrow">THE COUNTDOWN TO SOMETHING BEAUTIFUL</p><h2>Schön is <em>almost here.</em></h2><p>Opening early 2027 · Bansdroni, Kolkata</p><span class="coming-star">✦</span></section>
+    <section class="closing"><p class="eyebrow">OUTSTARES SCHÖN</p><h2>Feel the difference<br><em>in every detail.</em></h2><span>COMING SOON · BANS DRONI, KOLKATA</span></section>
   </main>
-  <footer><a class="wordmark" href="#top">OUTSTARES <span>SCHÖN</span></a><p>A considered hair & beauty experience.</p><div class="footer-bottom"><span>© <span id="year"></span> OUTSTARES SCHÖN. ALL RIGHTS RESERVED.</span><span>AN INITIATIVE BY JAWED ALAM</span></div></footer>
-  <script src="script.js"></script>
+
+  <footer><a class="footer-mark" href="#top">OUTSTARES <i>SCHÖN</i></a><span>© <span id="year"></span> OUTSTARES SCHÖN. ALL RIGHTS RESERVED.</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script src="./script.js"></script>
 </body>
 </html>
