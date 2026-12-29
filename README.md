@@ -94,3 +94,12 @@ Starting from the approved Version 16:
 - Premium audio: near-black background, stronger royal-purple glow, antique-gold ring and sound mark.
 - Sensory comfort: retains the approved black-and-gold UNWIND treatment.
 - Layout, typography, content, founder commitment, leadership and navigation are unchanged.
+
+
+## Version 19: Broad Ambient Jewel Lighting
+- Reworked the lighting gradients to spread broadly across each black visual panel.
+- Emerald illumination now has a wide, soft architectural wash with a restrained gold centre.
+- Royal-purple audio illumination now spreads across the panel instead of forming a tight bright ring.
+- Fine champagne-gold outlines remain as focal details.
+- The black-and-gold UNWIND treatment is retained.
+- All page layout, typography, wording and sections remain unchanged.
