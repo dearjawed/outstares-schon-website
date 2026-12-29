@@ -11,3 +11,7 @@
 
 .site-status{min-height:42px;padding:10px 5.5%;display:flex;align-items:center;justify-content:center;gap:12px;background:#111710;border-bottom:1px solid #c6a65b33;color:#bcb9ae;font-size:9px;letter-spacing:.025em;text-align:center}.site-status strong{font-size:8px;letter-spacing:.16em;color:#d8bd7c;white-space:nowrap}.status-light{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:#c9a75d;box-shadow:0 0 9px #c9a75d88}
 @media(max-width:700px){.site-status{padding:11px 6%;gap:8px;flex-wrap:wrap;font-size:8px;line-height:1.5}.site-status strong{font-size:7px}}
+
+
+/* Footer wordmark: use one consistent antique-gold colour. */
+footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
