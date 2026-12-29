@@ -285,3 +285,58 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   .principle-main{padding-top:45px}
   .principle-main h2{font-size:clamp(43px,12vw,64px)}
 }
+
+
+/* V18: high-contrast jewel lighting on near-black fields. */
+/* Intelligent lighting: black canvas, vivid emerald atmosphere and a clear gold core. */
+.sensory-light .sensory-visual{
+  background:
+    radial-gradient(circle at 50% 50%,
+      #f4dfa0 0%,
+      #d7bd72 8%,
+      #9c9852 16%,
+      #477b4d 31%,
+      #17402b 49%,
+      #050806 78%,
+      #020302 100%);
+}
+.sensory-light .light-disc{
+  border-color:#f2d995;
+  box-shadow:
+    0 0 0 18px #d8bd7c20,
+    0 0 0 42px #d8bd7c10,
+    0 0 38px #f0d58b88,
+    0 0 90px #5ca45d55;
+}
+
+/* Premium audio: true near-black background, unmistakable purple light, gold orbit. */
+.sensory-audio .sensory-visual{
+  background:
+    radial-gradient(circle at 50% 50%,
+      #f0d68e 0%,
+      #b99a62 7%,
+      #87538f 17%,
+      #63346f 30%,
+      #351b43 46%,
+      #140d19 68%,
+      #030304 100%);
+}
+.sensory-audio .sound-orbit{
+  border-color:#f0d995;
+  box-shadow:
+    0 0 0 18px #d8bd7c1c,
+    0 0 0 42px #a76ab51e,
+    0 0 38px #e0c77a66,
+    0 0 95px #9b59b766,
+    inset 0 0 25px #d8bd7c18;
+}
+.sensory-audio .sound-orbit b{
+  color:#f5df9e;
+  text-shadow:0 0 18px #f3d98a99;
+}
+.sensory-audio .sound-orbit i{
+  background:linear-gradient(#f0d995,transparent);
+  opacity:.95;
+}
+
+/* Keep the unwind panel's existing black-and-gold treatment as the reference. */

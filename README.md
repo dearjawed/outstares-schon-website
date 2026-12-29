@@ -86,3 +86,10 @@ The layout, content, leadership styling, and responsive behaviour are retained.
 - The centre label now reads “UNWIND” instead of “PAUSE”.
 - The founder's customer-first principle has been moved out of the sensory experience section into its own dedicated section after Leadership and before Find Schön / Location.
 - The founder principle is presented as JAWED's personal commitment behind the Outstares vision, not as an unrelated sensory-section footer.
+
+
+## Version 18 lighting contrast update
+- Intelligent lighting now has a near-black background, a stronger emerald-green halo and a clearly defined warm-gold centre and outline.
+- Premium audio now has a near-black background, a more vivid purple glow and clear antique-gold orbit lines.
+- The UNWIND panel remains unchanged as the black-and-gold reference.
+- Layout, copy, leadership, founder commitment, and all other site sections are unchanged.
