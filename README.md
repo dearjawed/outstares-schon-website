@@ -86,9 +86,3 @@ The layout, content, leadership styling, and responsive behaviour are retained.
 - The centre label now reads “UNWIND” instead of “PAUSE”.
 - The founder's customer-first principle has been moved out of the sensory experience section into its own dedicated section after Leadership and before Find Schön / Location.
 - The founder principle is presented as JAWED's personal commitment behind the Outstares vision, not as an unrelated sensory-section footer.
-
-
-## Version 17 visual trial
-- Audio sensory visual now uses a deep purple background with a warm gold centre glow and gold orbit details.
-- Founder section label is “FOUNDER'S COMMITMENT”.
-- The three founder-principle lines are styled gold, ivory, gold respectively. This is a visual trial and can be reverted independently.

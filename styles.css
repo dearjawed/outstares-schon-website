@@ -285,39 +285,3 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   .principle-main{padding-top:45px}
   .principle-main h2{font-size:clamp(43px,12vw,64px)}
 }
-
-
-/* V17: audio gets its own purple field with a warm gold centre glow. */
-.sensory-audio .sensory-visual{
-  background:
-    radial-gradient(ellipse at 50% 50%,
-      #e2c77d 0%,
-      #a88b55 9%,
-      #704b7c 23%,
-      #40264d 43%,
-      #21152b 68%,
-      #100d16 100%);
-}
-.sensory-audio .sound-orbit{
-  border-color:#e5cf91;
-  box-shadow:
-    0 0 0 18px #d8bd7c16,
-    0 0 0 38px #a77caf18,
-    0 0 58px #d8bd7c38,
-    inset 0 0 24px #d8bd7c16;
-}
-.sensory-audio .sound-orbit b{
-  color:#f0d99a;
-  text-shadow:0 0 18px #e8ce8a88;
-}
-.sensory-audio .sound-orbit i{
-  background:linear-gradient(#f0d99a,transparent);
-}
-
-/* Founder principle colour trial: gold / ivory / gold. */
-.principle-main h2 .principle-gold{
-  color:#d8bd7c;
-}
-.principle-main h2 .principle-white{
-  color:#f1eee6;
-}
