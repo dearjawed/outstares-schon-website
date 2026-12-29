@@ -1,14 +1,1 @@
-const menuButton = document.querySelector(".menu-toggle");
-const mobileNav = document.querySelector(".mobile-nav");
-if (menuButton && mobileNav) {
-  menuButton.addEventListener("click", () => {
-    const isOpen = mobileNav.classList.toggle("open");
-    menuButton.setAttribute("aria-expanded", String(isOpen));
-    menuButton.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
-  });
-  mobileNav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-    mobileNav.classList.remove("open");
-    menuButton.setAttribute("aria-expanded", "false");
-  }));
-}
-document.getElementById("year").textContent = new Date().getFullYear();
+const toggle=document.querySelector(".nav-toggle");const nav=document.querySelector(".nav");if(toggle&&nav){toggle.addEventListener("click",()=>{const open=nav.classList.toggle("nav-open");toggle.setAttribute("aria-expanded",String(open));toggle.querySelector("span").textContent=open?"−":"＋";});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("nav-open");toggle.setAttribute("aria-expanded","false");toggle.querySelector("span").textContent="＋";}));}document.getElementById("year").textContent=new Date().getFullYear();

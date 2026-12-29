@@ -1,32 +1,31 @@
-# Outstares Schön — Website
+# Outstares Schön — Editorial Website V3
 
-A responsive, premium static website for Outstares Schön, a luxury unisex hair and beauty salon coming to Bansdroni, Kolkata.
+This is a deliberately different visual direction from the earlier numbered-section design.
+
+## Design direction
+- Editorial luxury: alternating warm ivory and deep forest-black sections
+- Italiana display typography with Manrope body text
+- A CSS-built monogram/orbit hero treatment; no screenshot-style banner is embedded in the page
+- Distinct layouts for the manifesto, service cards, purified-water standard, ambiance, leadership and location
+- No repetitive section-number sequence in the page structure
 
 ## Files
-- `index.html` — complete page, metadata and BeautySalon structured data
-- `styles.css` — responsive black/obsidian, antique-gold, emerald and plum design
-- `script.js` — mobile navigation and footer year
-- `outstares-schon-hero-banner.png` — hero artwork, displayed with `object-fit: contain` so the full image is visible without cropping or zooming
-- `robots.txt` and `sitemap.xml` — search crawler files
+- `index.html`
+- `styles.css`
+- `script.js`
+- `robots.txt`
+- `sitemap.xml`
 
-## Cloudflare Pages settings
-- Framework preset: None
-- Production branch: `main`
-- Build command: leave blank
-- Build output directory: `.`
-- Root directory: `/` (default)
+## Cloudflare Pages
+Framework preset: None
+Production branch: main
+Build command: blank
+Build output directory: .
+Root directory: / (default)
 
-## Upload
-Extract the ZIP and upload all files to the root of the existing GitHub repository `dearjawed/outstares-schon-website`. Replace the previous files with these versions, then let Cloudflare Pages deploy the new commit.
+Upload all files to the repository root and commit to main. Cloudflare Pages should deploy the new commit automatically.
 
-## Brand details used
-- Outstares Schön — Luxury Unisex Hair & Beauty Salon
-- Bansdroni, Kolkata, West Bengal, India
-- Founder & Managing Director: JAWED
-- Director: Mili Sarkar
-- Opening: 2027 (no exact date published)
+## Brand information
+Outstares Schön is a luxury unisex hair and beauty salon coming to Bansdroni, Kolkata. Founder & Managing Director: JAWED. Director: Mili Sarkar. Opening year shown: 2027.
 
-## Content boundaries
-The service list includes hair, scalp, skin, grooming, manicure and pedicure services. It does not list makeup services or nail art. The site communicates no forced selling, no aggressive upselling and no staff sales targets.
-
-The purified-water statement is written as a brand-provided standard: purified water is used at wash and treatment stations, and customers are invited to test or verify it firsthand.
+The service menu includes hair architecture and styling, colour and texture, scalp and hair rituals, skin and facial therapy, grooming, manicure and pedicure. Makeup and nail art are not included.
