@@ -99,3 +99,5 @@ The layout, content, leadership styling, and responsive behaviour are retained.
 - Added a dedicated customer-first pricing promise after the treatment categories.
 - Clearly states that hair service charges are based on hair length, not hair thickness, and that no extra surcharge is added for thicker or more voluminous hair.
 - No logo or emblem image files are included in this update ZIP. Keep the existing logo assets in the GitHub repository; they do not need to be replaced.
+
+- Version 22: refined the Meet us section with layered near-black, deep forest and restrained royal-purple illumination to echo the founder commitment section; shifted the Colour & Texture treatment art to a richer champagne-gold palette.

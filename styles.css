@@ -352,3 +352,19 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   .pricing-promise{padding:58px 7%}
   .pricing-promise h2{font-size:clamp(36px,10vw,52px)}
 }
+
+
+/* V22: richer, layered jewel-tone treatment for the Meet us area. */
+.visit{
+  background:
+    radial-gradient(ellipse at 76% 42%, rgba(83,48,91,.30) 0%, transparent 43%),
+    radial-gradient(ellipse at 18% 82%, rgba(28,61,43,.34) 0%, transparent 48%),
+    linear-gradient(118deg, #090b09 0%, #111712 48%, #17101b 100%);
+}
+
+/* V22: elevate Colour & Texture with the same champagne-gold family as Skin & Facial Therapy. */
+.colour-art{
+  background:
+    radial-gradient(circle at 82% 22%, rgba(226,197,132,.24) 0%, transparent 28%),
+    linear-gradient(135deg, #30271b 0%, #806443 52%, #211b14 100%);
+}
