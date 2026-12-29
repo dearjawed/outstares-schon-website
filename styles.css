@@ -120,3 +120,33 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   .sensory-signoff p{font-size:22px}
   .philosophy-note{text-align:left;padding:0 7%}
 }
+
+
+/* V14 final polish: clean leadership names and wordmark-like name styling. */
+.people-row a,
+.people-row a:hover,
+.people-row a:focus,
+.people-row a:visited{
+  text-decoration:none !important;
+  border-bottom:0 !important;
+  box-shadow:none !important;
+  background-image:none !important;
+}
+.people-row a::after,
+.people-row a::before{
+  display:none !important;
+  content:none !important;
+}
+.people-row > div:first-child h3,
+.people-row > div:first-child h3 a{
+  color:#D8BD7C !important;
+  text-decoration:none !important;
+  border:0 !important;
+}
+.people-row > div:nth-child(2) h3,
+.people-row > div:nth-child(2) h3 a{
+  color:#F1EEE7 !important;
+}
+.people-row > div:nth-child(2) span{
+  color:#C8AA67;
+}

@@ -62,3 +62,10 @@ The sensory experience now uses three full-width, alternating split panels:
 This restores the wide, alternating editorial rhythm of the earlier Version 9 design rather than stacking three cards with the same orientation. On mobile, each panel stacks vertically for readability.
 
 The closing statement now clearly frames the customer-first / employee-second / company-profit-third principle as the founder's commitment behind the Outstares vision, including genuine quality, honest value, no exploitation and no forced upselling.
+
+
+## Version 14 final polish
+- Removed em dashes from website copy and replaced them with natural punctuation.
+- Removed the underline/decorative line beneath the clickable JAWED name.
+- JAWED remains clickable and gold.
+- Mili Sarkar is displayed in white.
