@@ -287,56 +287,74 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
 }
 
 
-/* V18: high-contrast jewel lighting on near-black fields. */
-/* Intelligent lighting: black canvas, vivid emerald atmosphere and a clear gold core. */
+/* V18 luxury sensory treatment: true-black grounds, vivid jewel light, fine antique-gold outlines. */
+/* Intelligent lighting: black surroundings with a rich emerald-green light source. */
 .sensory-light .sensory-visual{
   background:
-    radial-gradient(circle at 50% 50%,
-      #f4dfa0 0%,
-      #d7bd72 8%,
-      #9c9852 16%,
-      #477b4d 31%,
-      #17402b 49%,
-      #050806 78%,
-      #020302 100%);
+    radial-gradient(ellipse 34% 42% at 50% 50%,
+      rgba(226, 203, 132, .98) 0%,
+      rgba(174, 151, 91, .78) 12%,
+      rgba(48, 112, 72, .78) 34%,
+      rgba(16, 57, 36, .60) 57%,
+      rgba(5, 8, 6, 1) 100%),
+    #050806;
 }
 .sensory-light .light-disc{
-  border-color:#f2d995;
+  border-color:#e8d49b;
   box-shadow:
-    0 0 0 18px #d8bd7c20,
-    0 0 0 42px #d8bd7c10,
-    0 0 38px #f0d58b88,
-    0 0 90px #5ca45d55;
+    0 0 0 18px rgba(216,189,124,.08),
+    0 0 0 42px rgba(216,189,124,.035),
+    0 0 28px rgba(227,204,145,.30),
+    0 0 85px rgba(68,153,99,.28);
 }
 
-/* Premium audio: true near-black background, unmistakable purple light, gold orbit. */
+/* Premium audio: black surroundings with a saturated royal-purple light source. */
 .sensory-audio .sensory-visual{
   background:
-    radial-gradient(circle at 50% 50%,
-      #f0d68e 0%,
-      #b99a62 7%,
-      #87538f 17%,
-      #63346f 30%,
-      #351b43 46%,
-      #140d19 68%,
-      #030304 100%);
+    radial-gradient(ellipse 34% 42% at 50% 50%,
+      rgba(226, 203, 132, .96) 0%,
+      rgba(177, 145, 91, .78) 10%,
+      rgba(139, 65, 174, .88) 31%,
+      rgba(76, 31, 105, .76) 53%,
+      rgba(24, 12, 31, .92) 72%,
+      rgba(5, 5, 7, 1) 100%),
+    #050507;
 }
 .sensory-audio .sound-orbit{
-  border-color:#f0d995;
+  border-color:#ead59a;
   box-shadow:
-    0 0 0 18px #d8bd7c1c,
-    0 0 0 42px #a76ab51e,
-    0 0 38px #e0c77a66,
-    0 0 95px #9b59b766,
-    inset 0 0 25px #d8bd7c18;
+    0 0 0 18px rgba(216,189,124,.09),
+    0 0 0 42px rgba(158,91,190,.13),
+    0 0 70px rgba(158,91,190,.34),
+    0 0 24px rgba(232,210,151,.22),
+    inset 0 0 22px rgba(216,189,124,.10);
 }
 .sensory-audio .sound-orbit b{
-  color:#f5df9e;
-  text-shadow:0 0 18px #f3d98a99;
+  color:#f1d99a;
+  text-shadow:0 0 18px rgba(244,220,157,.55);
 }
 .sensory-audio .sound-orbit i{
-  background:linear-gradient(#f0d995,transparent);
-  opacity:.95;
+  background:linear-gradient(#ead59a,transparent);
 }
 
-/* Keep the unwind panel's existing black-and-gold treatment as the reference. */
+/* Sensory comfort: preserve the approved black-and-gold UNWIND look. */
+.sensory-calm .sensory-visual{
+  background:
+    radial-gradient(ellipse 32% 42% at 50% 50%,
+      rgba(222, 195, 126, .82) 0%,
+      rgba(133, 105, 54, .58) 19%,
+      rgba(48, 39, 23, .42) 43%,
+      rgba(5, 6, 5, 1) 100%),
+    #050605;
+}
+.sensory-calm .calm-halo{
+  border-color:#ead59a;
+  box-shadow:
+    0 0 0 25px rgba(216,189,124,.08),
+    0 0 0 50px rgba(216,189,124,.035),
+    0 0 62px rgba(216,189,124,.24),
+    inset 0 0 28px rgba(216,189,124,.12);
+}
+.sensory-calm .calm-halo span{
+  color:#f0d99a;
+}

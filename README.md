@@ -88,8 +88,9 @@ The layout, content, leadership styling, and responsive behaviour are retained.
 - The founder principle is presented as JAWED's personal commitment behind the Outstares vision, not as an unrelated sensory-section footer.
 
 
-## Version 18 lighting contrast update
-- Intelligent lighting now has a near-black background, a stronger emerald-green halo and a clearly defined warm-gold centre and outline.
-- Premium audio now has a near-black background, a more vivid purple glow and clear antique-gold orbit lines.
-- The UNWIND panel remains unchanged as the black-and-gold reference.
-- Layout, copy, leadership, founder commitment, and all other site sections are unchanged.
+## Version 18: Black + Jewel Light
+Starting from the approved Version 16:
+- Intelligent lighting: near-black background, richer emerald-green glow, antique-gold ring.
+- Premium audio: near-black background, stronger royal-purple glow, antique-gold ring and sound mark.
+- Sensory comfort: retains the approved black-and-gold UNWIND treatment.
+- Layout, typography, content, founder commitment, leadership and navigation are unchanged.
