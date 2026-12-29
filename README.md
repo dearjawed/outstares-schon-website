@@ -5,7 +5,7 @@ This is a deliberately different visual direction from the earlier numbered-sect
 ## Design direction
 - Editorial luxury: alternating warm ivory and deep forest-black sections
 - Italiana display typography with Manrope body text
-- A CSS-built monogram/orbit hero treatment; no screenshot-style banner is embedded in the page
+- The supplied crowned S emblem is used as the actual header logo; the hero keeps its separate decorative monogram treatment
 - Distinct layouts for the manifesto, service cards, purified-water standard, ambiance, leadership and location
 - No repetitive section-number sequence in the page structure
 
@@ -13,6 +13,7 @@ This is a deliberately different visual direction from the earlier numbered-sect
 - `index.html`
 - `styles.css`
 - `script.js`
+- `outstares-schon-emblem.png` — extracted crowned S emblem used in the header
 - `robots.txt`
 - `sitemap.xml`
 
