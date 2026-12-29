@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://schon.outstares.com/sitemap.xml
