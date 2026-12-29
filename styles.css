@@ -424,3 +424,33 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   .manifesto-signoff{grid-template-columns:1fr;gap:12px;margin-top:48px}
   .manifesto-signoff small{grid-column:auto}
 }
+.development-notice {
+  min-height: 42px;
+  padding: 10px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  background: #11150f;
+  border-bottom: 1px solid rgba(198,161,91,.25);
+  color: #c9c5b9;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: .08em;
+}
+
+.development-label {
+  color: #E2C98F;
+  letter-spacing: .16em;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+@media(max-width:600px) {
+  .development-notice {
+    gap: 4px;
+    padding: 10px 15px;
+    font-size: 9px;
+  }
+}
