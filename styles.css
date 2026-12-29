@@ -217,3 +217,71 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
 .visual-label{
   text-shadow:0 1px 10px #0008;
 }
+
+
+/* V16: sensory comfort becomes a black-and-gold unwind moment. */
+.sensory-calm .sensory-visual{
+  background:
+    radial-gradient(ellipse at 50% 50%,#b99a5a 0,#5d4b2b 17%,#171710 43%,#080a08 78%);
+}
+.sensory-calm .calm-halo{
+  border-color:#e5cf91;
+  box-shadow:0 0 0 25px #d4bd7c12,0 0 0 50px #d4bd7c08,0 0 55px #d8bd7c22,inset 0 0 35px #d4bd7c22;
+}
+.sensory-calm .calm-halo span{
+  color:#f0d99a;
+  letter-spacing:.28em;
+}
+
+/* V16: founder's operating principle has its own intentional section, away from sensory design. */
+.founder-principle{
+  position:relative;
+  overflow:hidden;
+  padding:75px 10% 95px;
+  background:
+    radial-gradient(ellipse at 78% 45%,#273a2b 0%,transparent 42%),
+    linear-gradient(120deg,#090b09,#111a13 68%,#17111b);
+  color:#eee9dc;
+}
+.principle-topline{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  padding-bottom:18px;
+  border-bottom:1px solid #d8bd7c42;
+  color:#c6a96a;
+  font-size:8px;
+  letter-spacing:.2em;
+}
+.principle-main{
+  max-width:900px;
+  padding:65px 0 0;
+}
+.principle-main .kicker{
+  color:#c6a96a;
+}
+.principle-main h2{
+  margin:20px 0 28px;
+  color:#f1eee6;
+  font-family:Italiana,serif;
+  font-size:clamp(48px,6.2vw,86px);
+  font-weight:400;
+  line-height:1.04;
+  letter-spacing:-.025em;
+}
+.principle-main h2 em{
+  color:#d8bd7c;
+}
+.principle-copy{
+  max-width:670px;
+  margin:0;
+  color:#c2c2b6;
+  font-size:12px;
+  line-height:2;
+}
+@media(max-width:700px){
+  .founder-principle{padding:55px 7% 65px}
+  .principle-topline{flex-direction:column;gap:9px}
+  .principle-main{padding-top:45px}
+  .principle-main h2{font-size:clamp(43px,12vw,64px)}
+}

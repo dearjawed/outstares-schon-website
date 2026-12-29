@@ -79,3 +79,10 @@ Introduced a more balanced Outstares Schön jewel palette:
 - Antique-gold accents remain consistent across the visual system.
 
 The layout, content, leadership styling, and responsive behaviour are retained.
+
+
+## Version 16 refinements
+- Sensory comfort visual changed to a black background with a warm gold light.
+- The centre label now reads “UNWIND” instead of “PAUSE”.
+- The founder's customer-first principle has been moved out of the sensory experience section into its own dedicated section after Leadership and before Find Schön / Location.
+- The founder principle is presented as JAWED's personal commitment behind the Outstares vision, not as an unrelated sensory-section footer.
