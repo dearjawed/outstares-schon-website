@@ -45,3 +45,9 @@ The OUTSTARES line is smaller and set in warm ivory, with letter spacing adjuste
 - Leadership: JAWED — Founder & Managing Director (linked to https://jawed.outstares.com/); Mili Sarkar — Director.
 - Replaced the sensory-section sign-off with the operating philosophy: Customer first. Employee second. Company profit third.
 - Added context that this means honest recommendations, no unnecessary treatments and no forced upselling.
+
+
+## Version 12 refinements
+- Sensory experience features are presented one after another in full-width horizontal rows on desktop, rather than three small side-by-side cards.
+- On mobile, each feature stacks its visual above its description.
+- Removed the decorative arrow from the JAWED leadership link; JAWED remains clickable and opens https://jawed.outstares.com/.

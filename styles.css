@@ -23,3 +23,22 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
 
 /* V11: clearer leadership roles and actual operating philosophy */
 .sensory-signoff{flex-wrap:wrap}.sensory-signoff p{font-size:clamp(18px,2vw,25px);text-align:center}.philosophy-note{max-width:760px;margin:17px auto 0;text-align:center;color:#716d61;font-size:11px;line-height:1.8}.people-row{grid-template-columns:1fr 1fr 1.2fr}.people-row .leader span{display:block;max-width:230px;line-height:1.7}.people-row .jawed-link{color:#e0c77f;border-bottom:1px solid #b99a5a;padding-bottom:3px}.people-row .jawed-link:hover{color:#fff0c5}.leadership-note{max-width:300px!important;line-height:1.9}@media(max-width:700px){.sensory-signoff{align-items:flex-start;flex-direction:column;gap:10px}.sensory-signoff p{text-align:left}.philosophy-note{text-align:left}.people-row{grid-template-columns:1fr 1fr;gap:24px}.people-row .leadership-note{grid-column:1/-1}}
+
+
+/* V12 refinement: restore the sensory experience to a calm, sequential layout. */
+.sensory-grid{display:flex;flex-direction:column;gap:18px}
+.sensory-card{display:grid;grid-template-columns:minmax(260px, .82fr) minmax(0, 1.18fr);align-items:stretch}
+.sensory-visual{height:auto;min-height:285px}
+.sensory-copy{padding:38px 42px;display:flex;flex-direction:column;justify-content:center}
+.sensory-copy h3{font-size:clamp(32px,3.2vw,46px);margin:16px 0 15px}
+.sensory-copy p{font-size:11px;max-width:620px;line-height:1.95}
+.sensory-signoff{margin-top:52px}
+.people-row .jawed-link{display:inline-block;color:#d8bd7c;border-bottom:1px solid #b99a5a;padding-bottom:4px;text-decoration:none}
+.people-row .jawed-link:hover,.people-row .jawed-link:focus-visible{color:#fff0c5}
+@media(max-width:700px){
+  .sensory-grid{gap:16px}
+  .sensory-card{grid-template-columns:1fr}
+  .sensory-visual{height:205px;min-height:205px}
+  .sensory-copy{padding:24px 22px 28px}
+  .sensory-copy h3{font-size:32px}
+}
