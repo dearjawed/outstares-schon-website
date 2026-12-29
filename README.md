@@ -69,3 +69,13 @@ The closing statement now clearly frames the customer-first / employee-second / 
 - Removed the underline/decorative line beneath the clickable JAWED name.
 - JAWED remains clickable and gold.
 - Mili Sarkar is displayed in white.
+
+
+## Version 15 colour update
+Introduced a more balanced Outstares Schön jewel palette:
+- Forest and emerald greens for hair and restorative care.
+- Deep plum and purple for colour/texture and the audio atmosphere.
+- Warm bronze/gold tones for skin and facial therapy.
+- Antique-gold accents remain consistent across the visual system.
+
+The layout, content, leadership styling, and responsive behaviour are retained.

@@ -150,3 +150,70 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
 .people-row > div:nth-child(2) span{
   color:#C8AA67;
 }
+
+
+/* V15: Outstares Schön jewel palette — forest green, antique gold and deep purple. */
+/* Treatment artwork uses a deliberate palette progression instead of repeating green. */
+.treatment-art{
+  background:
+    radial-gradient(circle at 82% 22%, #d8bd7c22 0 2%, transparent 25%),
+    linear-gradient(135deg,#10251b 0%,#1d3b2c 48%,#0b1510 100%);
+}
+.colour-art{
+  background:
+    radial-gradient(circle at 82% 22%, #d8bd7c2b 0 2%, transparent 25%),
+    linear-gradient(135deg,#24162b 0%,#493052 48%,#17111d 100%);
+}
+.scalp-art{
+  background:
+    radial-gradient(circle at 82% 22%, #d8bd7c26 0 2%, transparent 25%),
+    linear-gradient(135deg,#122b22 0%,#31513b 50%,#101811 100%);
+}
+.skin-art{
+  background:
+    radial-gradient(circle at 82% 22%, #e4c27a30 0 2%, transparent 25%),
+    linear-gradient(135deg,#38291f 0%,#806044 52%,#211a16 100%);
+}
+.care-art{
+  background:
+    radial-gradient(circle at 82% 22%, #d8bd7c30 0 2%, transparent 25%),
+    linear-gradient(135deg,#21162b 0%,#59395d 52%,#17111d 100%);
+}
+.treatment-art:before{
+  border-color:#d8bd7c88;
+  box-shadow:0 0 0 17px #d8bd7c14,0 0 0 35px #d8bd7c0a;
+}
+.treatment-art:after{
+  background:radial-gradient(circle,#d8bd7c55,transparent 68%);
+}
+
+/* Sensory experience: retain gold light, introduce a visible plum-purple soundscape. */
+.sensory-light .sensory-visual{
+  background:
+    radial-gradient(ellipse at 50% 50%,#e4cf91 0,#8d8058 19%,#34503c 51%,#101a14 100%);
+}
+.sensory-audio .sensory-visual{
+  background:
+    radial-gradient(ellipse at 50% 50%,#9a6b9c 0,#51375c 25%,#263127 57%,#111711 100%);
+}
+.sensory-calm .sensory-visual{
+  background:
+    radial-gradient(ellipse at 50% 50%,#b99a63 0,#5c4b55 24%,#263c30 56%,#101711 100%);
+}
+.sensory-audio .sound-orbit{
+  border-color:#d8bd7caa;
+  box-shadow:0 0 0 18px #a77caf18,0 0 0 38px #a77caf0d,0 0 55px #a77caf20;
+}
+.sensory-audio .sound-orbit b{
+  color:#ead5a0;
+}
+.sensory-audio .sound-orbit i{
+  background:linear-gradient(#e8d39a,transparent);
+}
+
+/* Keep the site recognisably Schön: gold typography and dark forest framing. */
+.treatment-art b,
+.treatment-art span,
+.visual-label{
+  text-shadow:0 1px 10px #0008;
+}
