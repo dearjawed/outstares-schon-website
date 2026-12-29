@@ -30,3 +30,6 @@ Upload all files to the repository root and commit to main. Cloudflare Pages sho
 Outstares Schön is a luxury unisex hair and beauty salon coming to Bansdroni, Kolkata. Founder & Managing Director: JAWED. Director: Mili Sarkar. Opening year shown: 2027.
 
 The service menu includes hair architecture and styling, colour and texture, scalp and hair rituals, skin and facial therapy, grooming, manicure and pedicure. Makeup and nail art are not included.
+
+
+Hero update: the CSS-drawn placeholder S has been removed. The extracted crowned S emblem is now displayed beside the hero headline using `outstares-schon-emblem-transparent.png`; the header logo remains unchanged.
