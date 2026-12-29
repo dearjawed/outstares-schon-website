@@ -424,36 +424,3 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   .manifesto-signoff{grid-template-columns:1fr;gap:12px;margin-top:48px}
   .manifesto-signoff small{grid-column:auto}
 }
-
-
-/* V31 typography refinement: improve tracking and mobile headline fit. */
-body { letter-spacing: .012em; }
-p, li, small, label { letter-spacing: .012em; }
-h1, h2, h3,
-.hero h1, .intro h2, .services h2, .water h2,
-.sensory h2, .sensory-copy h3, .people h2, .people-row h3,
-.visit h2, .visit-card h3, .treatment-info h3 {
-  letter-spacing: .008em;
-}
-.intro-lead, .sensory-lead, .sensory-signoff p {
-  letter-spacing: .012em;
-}
-@media (max-width: 700px) {
-  .intro h2 {
-    font-size: clamp(37px, 9.6vw, 48px);
-    line-height: 1.12;
-    letter-spacing: .005em;
-    overflow-wrap: normal;
-  }
-  .intro-lead {
-    font-size: 23px;
-    line-height: 1.42;
-    letter-spacing: .012em;
-  }
-  .manifesto-item h3,
-  .sensory-copy h3,
-  .people-row h3,
-  .visit-card h3 {
-    letter-spacing: .008em;
-  }
-}
