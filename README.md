@@ -100,4 +100,10 @@ The layout, content, leadership styling, and responsive behaviour are retained.
 - Clearly states that hair service charges are based on hair length, not hair thickness, and that no extra surcharge is added for thicker or more voluminous hair.
 - No logo or emblem image files are included in this update ZIP. Keep the existing logo assets in the GitHub repository; they do not need to be replaced.
 
-- Version 22: refined the Meet us section with layered near-black, deep forest and restrained royal-purple illumination to echo the founder commitment section; shifted the Colour & Texture treatment art to a richer champagne-gold palette.
+
+## Version 22: Hero, Meet Schön and Colour & Texture
+- Hero headline now reads “Hair & beauty, made personal.” Supporting copy makes the hair, skin and self-care offer clearer.
+- Hero location line now says “COMING TO BANSDRONI, KOLKATA”.
+- Meet Schön section now uses a layered deep aubergine / near-black background with restrained violet atmosphere and subtle warm detailing.
+- Colour & Texture treatment artwork now uses a dark champagne-bronze / gold palette instead of purple, remaining distinct from the warmer Skin & Facial artwork.
+- No logo assets are included in this update ZIP. Keep existing logo files in the repository.

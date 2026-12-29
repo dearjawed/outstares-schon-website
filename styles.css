@@ -354,17 +354,26 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
 }
 
 
-/* V22: richer, layered jewel-tone treatment for the Meet us area. */
+/* V22: luxurious aubergine Meet Schön area, with a layered low-key violet atmosphere. */
 .visit{
   background:
-    radial-gradient(ellipse at 76% 42%, rgba(83,48,91,.30) 0%, transparent 43%),
-    radial-gradient(ellipse at 18% 82%, rgba(28,61,43,.34) 0%, transparent 48%),
-    linear-gradient(118deg, #090b09 0%, #111712 48%, #17101b 100%);
+    radial-gradient(ellipse 72% 115% at 12% 55%,rgba(100,58,112,.30) 0%,rgba(55,31,65,.18) 42%,transparent 75%),
+    radial-gradient(ellipse 45% 100% at 88% 0%,rgba(73,43,82,.18),transparent 70%),
+    linear-gradient(115deg,#100b13 0%,#17101b 48%,#0b090e 100%);
+  position:relative;
 }
+.visit:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(90deg,transparent 0%,rgba(205,174,112,.035) 50%,transparent 100%);
+}
+.visit-copy,.visit-card{position:relative;z-index:1}
 
-/* V22: elevate Colour & Texture with the same champagne-gold family as Skin & Facial Therapy. */
+/* Colour & texture: deep champagne-bronze / dark gold, distinct from the facial gold. */
 .colour-art{
   background:
-    radial-gradient(circle at 82% 22%, rgba(226,197,132,.24) 0%, transparent 28%),
-    linear-gradient(135deg, #30271b 0%, #806443 52%, #211b14 100%);
+    radial-gradient(ellipse at 78% 38%,rgba(204,166,99,.25),transparent 38%),
+    linear-gradient(125deg,#17130e 0%,#302316 42%,#49351f 68%,#17130f 100%);
 }
