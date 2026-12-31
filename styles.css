@@ -502,26 +502,3 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   font-weight: 400;
   letter-spacing: normal;
 }
-/* V34: Consistent premium body typography on ivory sections */
-
-.intro-copy,
-.intro-copy p,
-.services-head > p,
-.sensory-lead,
-.treatment-info p,
-.sensory-copy p {
-  font-family: "DM Sans", sans-serif;
-  font-size: 13px;
-  font-weight: 400;
-  line-height: 1.85;
-  letter-spacing: 0;
-  color: #505149;
-}
-
-.intro-lead {
-  font-family: "DM Sans", sans-serif;
-  font-weight: 400;
-  letter-spacing: 0;
-  line-height: 1.85;
-  color: #505149;
-}
