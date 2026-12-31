@@ -491,11 +491,18 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   font-weight: 300;
 }
 
-/* V40: seamless dark sensory panels and no pale strip beneath the section. */
+/* V41: keep the sensory introduction warm; darken only the three text panels. */
 .sensory{
-  background:#080a08;
-  color:#f1eee7;
+  background:#e8e3d8;
+  color:#171a15;
   padding-bottom:0;
+}
+.sensory-intro{
+  background:#e8e3d8;
+  color:#171a15;
+}
+.sensory-grid{
+  background:#080a08;
 }
 .sensory-card{
   background:#080a08;
@@ -505,11 +512,14 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   background:#080a08;
   color:#f1eee7;
 }
+.sensory-copy h3{color:#f1eee7}
+.sensory-copy h3 em{color:#d8bd7c}
+.sensory-copy p{color:#c9c7bd}
 .sensory-visual{
   position:relative;
   isolation:isolate;
 }
-/* Visual-to-copy transition: soft fade, not a hard dividing line. */
+/* Keep the existing side fade between artwork and its adjacent black copy. */
 .sensory-light .sensory-visual::after,
 .sensory-calm .sensory-visual::after{
   content:"";
@@ -533,6 +543,18 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   pointer-events:none;
   background:linear-gradient(90deg,#080a08 0%,rgba(8,10,8,.45) 52%,transparent 100%);
 }
+/* Soften only the lower edge of the green lighting artwork into the black section below. */
+.sensory-light .sensory-visual::before{
+  content:"";
+  position:absolute;
+  z-index:2;
+  left:0;
+  right:0;
+  bottom:0;
+  height:clamp(45px,8vw,105px);
+  pointer-events:none;
+  background:linear-gradient(180deg,transparent 0%,rgba(8,10,8,.55) 58%,#080a08 100%);
+}
 @media(max-width:700px){
   .sensory{padding-bottom:0}
   .sensory-light .sensory-visual::after,
@@ -546,4 +568,5 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
     height:85px;
     background:linear-gradient(180deg,transparent 0%,rgba(8,10,8,.55) 52%,#080a08 100%);
   }
+  .sensory-light .sensory-visual::before{height:85px}
 }
