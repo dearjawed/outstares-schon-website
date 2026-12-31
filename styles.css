@@ -480,3 +480,40 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   font-weight:500;
   line-height:1.08;
 }
+
+/* V42: Softer warm ivory surfaces across the light sections */
+:root {
+  --schon-ivory: #ddd6c7;
+  --schon-ivory-card: #e5dece;
+  --schon-ivory-raised: #e9e2d4;
+}
+
+/* Main light section backgrounds */
+.intro,
+.services,
+.sensory {
+  background-color: var(--schon-ivory);
+}
+
+/* Light cards and panels */
+.treatment,
+.sensory-card,
+.sensory-copy {
+  background-color: var(--schon-ivory-card);
+}
+
+.treatment-info {
+  background-color: var(--schon-ivory-raised);
+}
+
+/* Keep the sensory section and its cards on one quieter tonal family */
+.sensory-card {
+  background: var(--schon-ivory-card);
+}
+
+/* Smooth visual transition between light sections */
+.intro,
+.services,
+.sensory {
+  background-image: linear-gradient(180deg, rgba(255,255,255,.035), rgba(30,25,16,.018));
+}
