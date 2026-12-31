@@ -536,3 +536,106 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
     display:none;
   }
 }
+
+
+/* New Year 2027 editorial greeting banner */
+.newyear-banner{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  padding:clamp(26px,4vw,48px) clamp(20px,5vw,72px);
+  color:#e5d5aa;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(39,75,54,.52) 0%, rgba(15,31,22,.22) 43%, transparent 76%),
+    linear-gradient(112deg,#080b09 0%,#101b14 48%,#080b09 100%);
+  border-top:1px solid rgba(201,169,100,.22);
+  border-bottom:1px solid rgba(201,169,100,.32);
+}
+.newyear-banner::before,
+.newyear-banner::after{
+  content:"";
+  position:absolute;
+  left:clamp(18px,4vw,58px);
+  right:clamp(18px,4vw,58px);
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(205,176,111,.62),transparent);
+  pointer-events:none;
+}
+.newyear-banner::before{top:12px}
+.newyear-banner::after{bottom:12px}
+.newyear-frame{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  max-width:1180px;
+  min-height:170px;
+  margin:0 auto;
+  border-left:1px solid rgba(205,176,111,.24);
+  border-right:1px solid rgba(205,176,111,.24);
+}
+.newyear-content{
+  position:relative;
+  z-index:1;
+  width:min(100%,850px);
+  padding:12px 28px;
+  text-align:center;
+}
+.newyear-eyebrow,
+.newyear-signoff{
+  margin:0;
+  color:#c9ad70;
+  font-family:"Manrope","DM Sans",sans-serif;
+  font-size:9px;
+  font-weight:500;
+  letter-spacing:.28em;
+}
+.newyear-content h2{
+  margin:10px 0 7px;
+  color:#d8c18b;
+  font-family:"Italiana",serif;
+  font-size:clamp(35px,5.2vw,66px);
+  font-weight:400;
+  line-height:1.02;
+  letter-spacing:-.025em;
+}
+.newyear-content h2 em{
+  color:#b99755;
+  font-style:italic;
+}
+.newyear-message{
+  margin:0 auto 14px;
+  max-width:560px;
+  color:rgba(226,218,197,.78);
+  font-family:"Manrope","DM Sans",sans-serif;
+  font-size:clamp(11px,1.15vw,13px);
+  font-weight:300;
+  line-height:1.7;
+  letter-spacing:.025em;
+}
+.newyear-signoff{
+  font-size:8px;
+  letter-spacing:.2em;
+}
+.newyear-side{
+  position:absolute;
+  top:50%;
+  color:rgba(201,173,112,.7);
+  font-family:"Italiana",serif;
+  font-size:clamp(25px,3vw,42px);
+  transform:translateY(-50%);
+}
+.newyear-side-left{left:clamp(12px,3vw,42px)}
+.newyear-side-right{right:clamp(12px,3vw,42px)}
+@media(max-width:600px){
+  .newyear-banner{padding:20px 14px}
+  .newyear-frame{min-height:158px}
+  .newyear-content{padding:14px 30px}
+  .newyear-eyebrow{font-size:7px;letter-spacing:.2em}
+  .newyear-content h2{font-size:clamp(32px,9vw,43px);margin:9px 0 8px}
+  .newyear-message{font-size:10px;line-height:1.55;max-width:280px;margin-bottom:11px}
+  .newyear-signoff{font-size:7px;letter-spacing:.13em}
+  .newyear-side{font-size:19px}
+  .newyear-side-left{left:7px}
+  .newyear-side-right{right:7px}
+}
