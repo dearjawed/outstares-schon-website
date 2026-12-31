@@ -508,3 +508,6 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
 }
 
 /* Keep the light surfaces visually related without affecting dark sections or artwork. */
+
+/* Remove only the bottom gap after the Sensory section. */
+.sensory { padding-bottom: 0 !important; }
