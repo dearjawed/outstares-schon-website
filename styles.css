@@ -454,41 +454,51 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
     font-size: 9px;
   }
 }
-/* V31: Improved typography readability on light backgrounds */
+/* V32: Balanced editorial typography */
 
-/* Serif headings */
+/* LIGHT / IVORY SECTIONS */
 .intro h2,
 .services h2,
-.treatment-info h3,
 .sensory h2,
-.sensory-copy h3 {
-  font-weight: 600;
-  letter-spacing: 0.02em;
-}
-
-/* Editorial serif paragraphs */
+.treatment-info h3,
+.sensory-copy h3,
 .intro-lead,
-.sensory-lead {
-  font-weight: 600;
-  letter-spacing: 0.02em;
+.sensory-lead,
+.sensory-signoff p {
+  font-weight: 400;
+  letter-spacing: normal;
 }
 
-/* Supporting text on ivory backgrounds */
 .intro-copy,
 .intro-copy p,
 .services-head > p,
 .treatment-info p,
 .sensory-copy p {
-  font-weight: 500;
-  letter-spacing: 0.02em;
+  font-weight: 400;
+  letter-spacing: normal;
 }
 
-/* Small labels and links on light backgrounds */
-.dark-kicker,
-.services .kicker,
-.sensory .kicker,
-.treatment-info a,
-.sensory-index {
-  font-weight: 600;
-  letter-spacing: 0.22em;
+/* DARK SECTIONS: slightly stronger for readability */
+.manifesto-item h3,
+.people h2,
+.people-row h3,
+.founder-principle h2,
+.pricing-promise h2,
+.water h2,
+.water-lead,
+.visit h2,
+.visit-card h3 {
+  font-weight: 500;
+  letter-spacing: normal;
+}
+
+.manifesto-item p,
+.people-row p,
+.principle-copy,
+.pricing-promise-inner > p:not(.kicker),
+.water-copy > p:not(.kicker):not(.water-lead),
+.visit-copy > p,
+.visit-card p {
+  font-weight: 400;
+  letter-spacing: normal;
 }
