@@ -454,42 +454,17 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
     font-size: 9px;
   }
 }
-/* V35: Schön luxury editorial typography and contrast */
+/* V36: Selective luxury typography and sensory contrast */
 
-/* Luxury heading typography */
-.intro h2,
-.services h2,
-.sensory h2,
-.treatment-info h3,
-.sensory-copy h3,
+/* New font only for selected editorial paragraphs */
 .intro-lead,
-.sensory-lead,
-.manifesto-item h3,
-.people h2,
-.people-row h3,
-.water h2,
-.visit h2,
-.visit-card h3 {
+.sensory-lead {
   font-family: "Cormorant Garamond", serif;
   font-weight: 500;
   letter-spacing: normal;
 }
 
-/* Light sensory introduction */
-.sensory {
-  background: #ffffff;
-  color: #151711;
-}
-
-.sensory-intro {
-  background: #ffffff;
-}
-
-.sensory-lead {
-  color: #343630;
-}
-
-/* Black alternating sensory text panels */
+/* Sensory text panels */
 .sensory-copy {
   background: #080a08;
   color: #f1eee7;
@@ -505,43 +480,6 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
 
 .sensory-copy p {
   color: #c9c7bd;
-  font-family: "DM Sans", sans-serif;
-  font-weight: 400;
-  letter-spacing: normal;
 }
 
-/* Supporting descriptions on ivory and white sections */
-.intro-copy,
-.intro-copy p,
-.services-head > p,
-.treatment-info p {
-  font-family: "DM Sans", sans-serif;
-  font-weight: 400;
-  letter-spacing: normal;
-}
-
-/* Preserve dark-section text contrast */
-.manifesto,
-.people,
-.founder-principle,
-.pricing-promise,
-.water,
-.visit {
-  color: #f1eee7;
-}
-
-.manifesto-item h3,
-.people-row h3 {
-  color: #f1eee7;
-}
-
-/* Mobile: maintain the same black and white treatment */
-@media (max-width: 700px) {
-  .sensory-copy {
-    background: #080a08;
-  }
-
-  .sensory-copy h3 {
-    color: #f1eee7;
-  }
-}
+/* Keep original typography everywhere else */
