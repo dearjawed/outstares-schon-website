@@ -454,17 +454,18 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
     font-size: 9px;
   }
 }
-/* V36: Selective luxury typography and sensory contrast */
+/* V37: Selective luxury editorial typography */
 
-/* New font only for selected editorial paragraphs */
+/* New luxury font for selected editorial text */
 .intro-lead,
-.sensory-lead {
+.sensory-lead,
+.manifesto-item h3 {
   font-family: "Cormorant Garamond", serif;
   font-weight: 500;
   letter-spacing: normal;
 }
 
-/* Sensory text panels */
+/* Black sensory text panels */
 .sensory-copy {
   background: #080a08;
   color: #f1eee7;
@@ -482,4 +483,8 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   color: #c9c7bd;
 }
 
-/* Keep original typography everywhere else */
+/* Our Promise descriptions retain original Manrope typography */
+.manifesto-item p {
+  font-family: "Manrope", "DM Sans", sans-serif;
+  font-weight: 300;
+}
