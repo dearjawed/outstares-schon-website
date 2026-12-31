@@ -481,39 +481,30 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   line-height:1.08;
 }
 
-/* V42: Softer warm ivory surfaces across the light sections */
+/* V43: Unified premium champagne-ivory palette across all light website surfaces */
 :root {
-  --schon-ivory: #ddd6c7;
-  --schon-ivory-card: #e5dece;
-  --schon-ivory-raised: #e9e2d4;
+  --schon-ivory: #ded7c8;
+  --schon-ivory-card: #e4ddcf;
+  --schon-ivory-raised: #e8e1d3;
 }
 
-/* Main light section backgrounds */
+/* Main light sections */
 .intro,
 .services,
 .sensory {
   background-color: var(--schon-ivory);
+  background-image: linear-gradient(180deg, rgba(255,255,255,.025), rgba(30,25,16,.012));
 }
 
-/* Light cards and panels */
+/* Light service and sensory cards */
 .treatment,
-.sensory-card,
-.sensory-copy {
+.sensory-card {
   background-color: var(--schon-ivory-card);
 }
 
-.treatment-info {
+.treatment-info,
+.sensory-copy {
   background-color: var(--schon-ivory-raised);
 }
 
-/* Keep the sensory section and its cards on one quieter tonal family */
-.sensory-card {
-  background: var(--schon-ivory-card);
-}
-
-/* Smooth visual transition between light sections */
-.intro,
-.services,
-.sensory {
-  background-image: linear-gradient(180deg, rgba(255,255,255,.035), rgba(30,25,16,.018));
-}
+/* Keep the light surfaces visually related without affecting dark sections or artwork. */
