@@ -511,3 +511,28 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
 
 /* Remove only the bottom gap after the Sensory section. */
 .sensory { padding-bottom: 0 !important; }
+
+/* Mobile: identify the water-quality section before the H2O visual */
+@media(max-width:700px){
+  .water-visual{
+    position:relative;
+    padding-top:55px;
+  }
+
+  .water-visual::after{
+    content:"A STANDARD YOU CAN VERIFY";
+    position:absolute;
+    top:28px;
+    left:0;
+    right:0;
+    text-align:center;
+    color:#d8bd7c;
+    font-family:"Manrope","DM Sans",sans-serif;
+    font-size:8px;
+    letter-spacing:.2em;
+  }
+
+  .water-copy > .kicker{
+    display:none;
+  }
+}
