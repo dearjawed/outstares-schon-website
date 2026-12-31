@@ -502,45 +502,26 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
   font-weight: 400;
   letter-spacing: normal;
 }
-/* V33: Refined and readable supporting typography */
+/* V34: Consistent premium body typography on ivory sections */
 
-/* Our Point of View */
 .intro-copy,
-.intro-copy p {
-  font-family: "Manrope", "DM Sans", sans-serif;
+.intro-copy p,
+.services-head > p,
+.sensory-lead,
+.treatment-info p,
+.sensory-copy p {
+  font-family: "DM Sans", sans-serif;
   font-size: 13px;
   font-weight: 400;
-  line-height: 1.9;
-  letter-spacing: normal;
-  color: #505149;
-}
-
-/* Sensory Experience introduction */
-.sensory-lead {
-  font-family: "Manrope", "DM Sans", sans-serif;
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 1.9;
-  letter-spacing: normal;
-  color: #505149;
-}
-
-/* Service descriptions */
-.treatment-info p {
-  font-family: "Manrope", "DM Sans", sans-serif;
-  font-size: 11px;
-  font-weight: 400;
   line-height: 1.85;
-  letter-spacing: normal;
-  color: #55564e;
+  letter-spacing: 0;
+  color: #505149;
 }
 
-/* Sensory experience descriptions */
-.sensory-copy p {
-  font-family: "Manrope", "DM Sans", sans-serif;
-  font-size: 12px;
+.intro-lead {
+  font-family: "DM Sans", sans-serif;
   font-weight: 400;
-  line-height: 1.9;
-  letter-spacing: normal;
+  letter-spacing: 0;
+  line-height: 1.85;
   color: #505149;
 }
