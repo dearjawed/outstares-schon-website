@@ -536,3 +536,23 @@ footer .footer-brand, footer .footer-brand b { color: #d8bd7c; }
     display:none;
   }
 }
+/* Premium champagne-gold gradient for key dark-section headings */
+.hero h1,
+.hero h1 em,
+.pricing-promise h2,
+.pricing-promise h2 em,
+.principle-main h2,
+.principle-main h2 em {
+  background: linear-gradient(
+    115deg,
+    #a98240 0%,
+    #c6a45e 24%,
+    #e2cc91 48%,
+    #b99550 72%,
+    #d8bd7c 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
